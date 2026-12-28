@@ -23,7 +23,7 @@ I build experimental security tooling primarily in Python, with working knowledg
 🕸 WRITING NODE
 
 📝 I sometimes write articles on
-🔗 https://linktr.ee/veiluponveil
+🔗 [feel_Free](https://qurolvov.vercel.app)
 
 Truth exists in telemetry.
 📡 CONTACT CHANNEL
